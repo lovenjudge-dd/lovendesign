@@ -4,10 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Loven Hatulan — Web Developer &amp; Digital Designer</title>
-<meta name="description" content="Loven Hatulan designs and builds responsive websites, graphics and brand materials that help businesses turn visitors into customers.">
+<meta name="description" content="Loven Hatulan designs and builds responsive websites, custom web development, graphics and marketing collaterals that help businesses turn visitors into customers.">
+<meta name="theme-color" content="#F7F7F7">
+<link rel="canonical" href="https://lovendesign.me/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lovendesign.me/">
+<meta property="og:title" content="Loven Hatulan — Web Developer &amp; Digital Designer">
+<meta property="og:description" content="Responsive websites, custom development, graphics and marketing collaterals that help businesses turn visitors into customers.">
+<meta property="og:image" content="https://lovendesign.me/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Loven Hatulan","jobTitle":"Web Developer & Digital Designer","url":"https://lovendesign.me/","email":"mailto:lovensonhatulan@gmail.com","knowsAbout":["Web design","Web development","WordPress","Framer","Graphic design","Brand identity"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /*
 VOICE: friendly, first-person, confident; a designer talking to a business owner
@@ -64,7 +76,7 @@ p{margin:0}
 @media(max-width:760px){.nav ul,.nav>.ct{display:none}.burger{display:block}.nav.open{flex-wrap:wrap}.nav.open ul{display:grid;width:100%;order:3;margin:6px 0 0}.nav.open ul a{padding:12px}.nav.open>.ct{display:block;width:100%;order:4;text-align:center;margin-top:4px}}
 </style>
 <nav class="nav" id="nav" aria-label="Main">
-  <a href="#top" class="logo"><img src="img/logo.jpg" alt="">LOVEN</a>
+  <a href="#top" class="logo"><img src="img/logo.webp" alt="" width="42" height="42">LOVEN</a>
   <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   <ul><li><a href="#work">Work</a></li><li><a href="#how">How I work</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li></ul>
   <a class="ct" href="#contact">Contact</a>
@@ -220,7 +232,7 @@ p{margin:0}
       <svg class="rings" viewBox="0 0 200 200" aria-hidden="true"><g fill="none"><rect x="10" y="10" width="220" height="220" rx="44" fill="#FFF1E7"/><rect x="40" y="40" width="200" height="200" rx="38" fill="#FFE6D4"/><rect x="70" y="70" width="180" height="180" rx="32" fill="#FFDAC0"/><rect x="100" y="100" width="160" height="160" rx="26" fill="#FFCEAA"/></g></svg>
     </div></div>
     <div class="bz stat rv"><div class="in">
-      <img class="mk" src="img/logo.jpg" alt="">
+      <img class="mk" src="img/logo.webp" alt="" width="50" height="50" loading="lazy">
       <div class="n"><span data-count="100">100</span>+</div>
       <p class="l">Projects completed since 2016</p>
       <ul>
@@ -231,7 +243,7 @@ p{margin:0}
     </div></div>
     <div class="bz sup wide rv"><div class="in">
       <div class="t"><h3>24-hour<br>email support</h3><p>Message me anytime and you'll hear back within 24 hours, during the project and after launch.</p></div>
-      <div class="kb"><img src="img/keyboard.jpg" alt="Compact keyboard with an orange mail key"></div>
+      <div class="kb"><img src="img/keyboard.webp" alt="Compact keyboard with an orange mail key" width="1000" height="954" loading="lazy" decoding="async"></div>
     </div></div>
     <div class="spec wide rv">
       <div><h3>Graphic &amp; web design specialist</h3><p>Visual identities, responsive web layouts and video content that all look like they come from the same business.</p></div>
@@ -421,7 +433,7 @@ details{border-bottom:1px solid var(--line)}
 details:last-child{border-bottom:0}
 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-size:18px;font-weight:500}
 summary::-webkit-details-marker{display:none}
-summary i{flex:none;width:32px;height:32px;display:grid;place-items:center;font-style:normal;font-size:26px;font-weight:300;transition:transform .3s,color .3s}
+summary i{flex:none;width:32px;height:32px;display:grid;place-items:center;font-style:normal;font-size:26px;font-weight:400;transition:transform .3s,color .3s}
 details[open] summary i{transform:rotate(45deg);color:var(--or)}
 details p{color:var(--muted);padding:0 48px 22px 0}
 @media(max-width:600px){.faqbox{padding:4px 18px}details p{padding-right:0}summary{font-size:17px}}
@@ -434,26 +446,72 @@ details p{color:var(--muted);padding:0 48px 22px 0}
 </section>
 
 <style>
-.cta{max-width:860px;margin:0 auto}
-.cta .in{text-align:center;padding:clamp(40px,6vw,64px) 24px;display:grid;justify-items:center;gap:18px}
-.cta h2{font-size:clamp(32px,4.6vw,48px)}
-.cta p{color:var(--ink2);font-size:18px;max-width:46ch}
+.ct .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);padding:clamp(28px,5vw,56px);align-items:start}
+.ct .l{display:grid;gap:18px;justify-items:start;position:sticky;top:120px}
+.ct h2{font-size:clamp(32px,4vw,46px)}
+.ct .l p{color:var(--ink2);font-size:18px;max-width:40ch}
 .open{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:15px}
-.mail{color:var(--muted);font-size:16px;border-top:1px solid var(--line);padding-top:18px;margin-top:6px;width:min(420px,100%)}
+.mail{color:var(--muted);font-size:16px;border-top:1px solid var(--line);padding-top:18px;width:100%}
 .mail a{color:var(--ink);font-weight:500}
+.cf{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#FAFAFA;border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,28px)}
+.cf .full{grid-column:1/-1}
+.cf label{display:grid;gap:7px;font-size:14px;font-weight:500;color:#333}
+.cf label em{font-style:normal}.cf label span{color:var(--or)}
+.cf input,.cf select,.cf textarea{width:100%;font:16px/1.4 Outfit,sans-serif;color:var(--ink);background:#fff;border:1px solid #E2E2E4;border-radius:12px;padding:12px 14px;min-height:48px;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+.cf select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23666' stroke-width='1.8'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.cf textarea{min-height:130px;resize:vertical}
+.cf input:focus,.cf select:focus,.cf textarea:focus{outline:none;border-color:var(--or);box-shadow:0 0 0 4px rgba(255,110,19,.14)}
+.cf input:user-invalid,.cf textarea:user-invalid{border-color:#D93D3D}
+.cf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cf .act{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.cf button[disabled]{opacity:.65;cursor:progress}
+.cf .msg{font-size:15px}
+.cf .msg.ok{color:#1E8E63}.cf .msg.err{color:#C53030}
+.cf.sent .fld{display:none}
+.done{display:none;grid-column:1/-1;text-align:center;padding:30px 10px;gap:10px;justify-items:center}
+.cf.sent .done{display:grid}
+.done b{width:54px;height:54px;border-radius:50%;background:#E8F7F0;display:grid;place-items:center}
+.done h3{font-size:24px}.done p{color:var(--muted)}
+@media(max-width:860px){.ct .in{grid-template-columns:1fr}.ct .l{position:static}}
+@media(max-width:520px){.cf{grid-template-columns:1fr}}
 footer{border-top:1px solid #E8E8E8;margin-top:clamp(64px,8vw,100px)}
 .fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:30px 0;color:var(--muted);font-size:16px}
 .fb b{color:var(--ink);font-weight:500}
 .fb a:hover{color:var(--or)}
 </style>
-<section id="contact">
+<section id="contact" class="ct">
   <div class="wrap">
-    <div class="bz cta rv"><div class="in">
-      <h2>Ready for a website that brings in work? <span class="or">Let's build it together.</span></h2>
-      <p>Book a free 30-minute call. We'll look at where your business is now and what would make the biggest difference.</p>
-      <a class="btn b-dk" href="https://calendly.com/lovenson-hatulan/30min" target="_blank" rel="noopener">Book a free call<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
-      <span class="open"><span class="dot"></span>Open for new projects</span>
-      <p class="mail">Prefer email? <a href="mailto:lovensonhatulan@gmail.com">lovensonhatulan@gmail.com</a></p>
+    <div class="bz rv"><div class="in">
+      <div class="l">
+        <span class="tag">Contact</span>
+        <h2>Ready for a website that brings in work? <span class="or">Let's build it together.</span></h2>
+        <p>Tell me about your project and I'll reply within 24 hours. Or book a free 30-minute call and we'll talk it through.</p>
+        <a class="btn b-dk" href="https://calendly.com/lovenson-hatulan/30min" target="_blank" rel="noopener">Book a free call<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+        <span class="open"><span class="dot"></span>Open for new projects</span>
+        <p class="mail">Prefer email? <a href="mailto:lovensonhatulan@gmail.com">lovensonhatulan@gmail.com</a></p>
+      </div>
+      <form class="cf" id="cf" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label class="fld"><em>Name <span>*</span></em><input name="name" autocomplete="name" required maxlength="120"></label>
+        <label class="fld"><em>Email <span>*</span></em><input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+        <label class="fld"><em>Company or website</em><input name="company" autocomplete="organization" maxlength="160"></label>
+        <label class="fld"><em>What do you need?</em><select name="service">
+            <option>New website</option><option>Website redesign</option><option>Custom development</option><option>Graphic design &amp; marketing collaterals</option><option>Brand identity</option><option>Video editing</option><option>Something else</option>
+          </select></label>
+        <label class="fld"><em>Budget</em><select name="budget">
+            <option>Not sure yet</option><option>Under $500</option><option>$500 – $1,500</option><option>$1,500 – $3,000</option><option>$3,000+</option>
+          </select></label>
+        <label class="fld"><em>Timeline</em><select name="timeline">
+            <option>Flexible</option><option>As soon as possible</option><option>Within a month</option><option>1–3 months</option>
+          </select></label>
+        <label class="fld full"><em>Project details <span>*</span></em><textarea name="message" required maxlength="4000" placeholder="What are you working on, and what should the website or design help you achieve?"></textarea></label>
+        <div class="act fld full">
+          <button class="btn b-or" type="submit">Send message<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+          <span class="msg" id="cfmsg" role="status" aria-live="polite"></span>
+        </div>
+        <div class="done" tabindex="-1" id="cfdone"><b><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E8E63" stroke-width="2.6"><path d="M5 12l5 5L20 7"/></svg></b><h3>Thanks, your message is in!</h3><p>I'll get back to you within 24 hours.</p></div>
+      </form>
     </div></div>
   </div>
 </section>
@@ -499,16 +557,16 @@ h1.innerHTML=h1.innerHTML.replace(/(<span class="or">.*?<\/span>|[^\s<]+)/g,m=>m
 
 /* projects */
 const P=[
- {n:'Mission Launch',u:'https://mission-launch.org/',c:'Web Design | Dev',t:'Framer | Photoshop',i:'mission'},
- {n:'WWC',u:'https://gowwc.com/',c:'Web Design',t:'Figma | Photoshop | Illustrator',i:'wwc'},
- {n:'Braithwaite Contracting',u:'https://braithwaitecontractinganddriveways.co.uk/home',c:'Web Design | Dev',t:'WordPress | WPBakery',i:'braithwaite'},
- {n:'Oliver the Chiropractor',u:'https://oliverthechiropractor.co.uk/',c:'Web Design | Dev',t:'WordPress | Elementor',i:'oliver'},
- {n:'GMH Landscaping',u:'https://gmh-landscaping.co.uk/',c:'Web Design | Dev',t:'WordPress | WPBakery',i:'gmh'},
- {n:'Stucco + Stucco',u:'https://stuccostucco.com/',c:'Web Design',t:'WordPress | Elementor',i:'stucco'}
+ {n:'Mission Launch',u:'https://mission-launch.org/',c:'Web Design | Dev',t:'Framer | Photoshop',i:'mission',h:740},
+ {n:'WWC',u:'https://gowwc.com/',c:'Web Design',t:'Figma | Photoshop | Illustrator',i:'wwc',h:741},
+ {n:'Braithwaite Contracting',u:'https://braithwaitecontractinganddriveways.co.uk/home',c:'Web Design | Dev',t:'WordPress | WPBakery',i:'braithwaite',h:741},
+ {n:'Oliver the Chiropractor',u:'https://oliverthechiropractor.co.uk/',c:'Web Design | Dev',t:'WordPress | Elementor',i:'oliver',h:735},
+ {n:'GMH Landscaping',u:'https://gmh-landscaping.co.uk/',c:'Web Design | Dev',t:'WordPress | WPBakery',i:'gmh',h:799},
+ {n:'Stucco + Stucco',u:'https://stuccostucco.com/',c:'Web Design',t:'WordPress | Elementor',i:'stucco',h:796}
 ];
 $('#workgrid').innerHTML=P.map(p=>`<a class="proj rv" href="${esc(p.u)}" target="_blank" rel="noopener">
  <div class="top">${esc(p.c)}<span>${esc(p.t)}</span></div>
- <div class="shot"><img src="img/${esc(p.i)}.jpg" alt="${esc(p.n)} website" loading="lazy"></div>
+ <div class="shot"><img src="img/${esc(p.i)}.webp" alt="${esc(p.n)} website" width="1000" height="${p.h}" loading="lazy" decoding="async"></div>
  <div class="go"><span>${esc(p.n)}</span>${arrow}</div></a>`).join('');
 
 const soc='<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>';
@@ -532,6 +590,21 @@ const F=[
  ['What design tools do you work with?','Figma, Photoshop, Illustrator, InDesign, Adobe XD, After Effects and Canva for design, and WordPress (Elementor or WPBakery), Framer or custom code (HTML, CSS and JavaScript) for building.']
 ];
 $('#faqs').innerHTML=F.map((f,i)=>`<details${i===0?' open':''}><summary>${esc(f[0])}<i>+</i></summary><p>${esc(f[1])}</p></details>`).join('');
+
+/* contact form (Netlify Forms) */
+const cf=$('#cf');
+cf.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const btn=cf.querySelector('button'),msg=$('#cfmsg');
+ btn.disabled=true;msg.className='msg';msg.textContent='Sending…';
+ try{
+  const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(cf)).toString()});
+  if(!r.ok)throw new Error(r.status);
+  cf.classList.add('sent');cf.reset();$('#cfdone').focus();
+ }catch(err){
+  msg.className='msg err';msg.textContent='Sorry, that didn\'t go through. Please email me at lovensonhatulan@gmail.com.';
+ }finally{btn.disabled=false}
+});
 
 /* nav */
 const nav=$('#nav'),bg=$('#burger');
